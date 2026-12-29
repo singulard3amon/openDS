@@ -1,0 +1,59 @@
+# Build output (Cargo)
+/target/
+/target*/
+**/*.rs.bk
+.cargo/
+
+# Local tools and editors
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Private working notes (never published)
+/docs/private/
+/scratch/
+/workfiles/
+
+# Runtime files: logs, caches, saves, screenshots
+*.log
+/cache/
+*.texcache
+opends_names.txt
+/.opends/
+slot[0-9].txt
+slot[0-9].txt.bak
+*.png
+*.raw
+
+# Game data and media: never commit files from the game or recordings of it
+/DATA/
+/Data/
+/data/
+movWW/
+*.bdt
+*.bhd5
+*.bhd
+*.dcx
+*.bnd
+*.tpf
+*.flver
+*.hkx
+*.fsb
+*.fev
+*.wmv
+*.mjpeg
+*.mp3
+*.mp4
+*.mkv
+*.sl2
+*.zip
+*.7z
+*.rar

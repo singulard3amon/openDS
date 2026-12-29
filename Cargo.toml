@@ -1,0 +1,33 @@
+[package]
+name = "opends"
+version = "0.1.0-alpha.1"
+edition = "2024"
+description = "An open-source engine reimplementation of Dark Souls: Prepare to Die Edition (bring your own game files)"
+license = "GPL-3.0-or-later"
+readme = "README.md"
+publish = false
+default-run = "opends"
+
+[features]
+default = ["play", "bundled"]
+play = ["dep:sdl2", "dep:gl", "dep:png"]
+bundled = ["sdl2?/bundled", "sdl2?/static-link"]
+
+[dependencies]
+flate2 = "1.1.11"
+sdl2 = { version = "0.37", optional = true }
+gl = { version = "0.14", optional = true }
+png = { version = "0.17", optional = true }
+
+[[bin]]
+name = "opends"
+path = "src/main.rs"
+
+[[bin]]
+name = "opends-play"
+path = "src/bin/play.rs"
+required-features = ["play"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
